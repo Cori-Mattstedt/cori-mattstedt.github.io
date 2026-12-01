@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cori-mattstedt.github.io/sitemap.xml
