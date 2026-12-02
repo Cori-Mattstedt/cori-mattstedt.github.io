@@ -93,19 +93,18 @@
 </section>
 <figure class="ae-window" style="margin:0 auto">
   <img decoding="async" fetchpriority="high" src="/assets/img/aevum-visual.webp" srcset="/assets/img/aevum-visual-800.webp 800w, /assets/img/aevum-visual.webp 1126w" sizes="(max-width: 1600px) 92vw, 1480px" alt="Aevum's visual identity: a luminous violet core inside a geodesic sphere, encircled by arcs of violet and cyan light" width="1126" height="832">
-  <figcaption>Aevum: the companion's visual identity · image provided by Cori</figcaption>
+  <figcaption>Aevum's visual identity: a local-first AI system built around memory, voice, immersive interaction and human-governed intelligence.</figcaption>
 </figure>
 
 <div class="wrap">
   <dl class="glance rise">
     <div><dt>What it is</dt><dd>Aevum is a local-first AI companion. AevumOS is its architecture: local models, persistent memory, document retrieval, voice interaction and immersive real-time visuals, under human governance.</dd></div>
     <div><dt>Why it matters</dt><dd>Most assistants depend on cloud services, forget context, and give people little control over what is remembered or how it is used.</dd></div>
-    <div><dt>My role</dt><dd>Creator and product architect: vision, behavioural architecture, requirements and experience; directing AI-assisted development; testing, reproducing defects and documenting decisions.</dd></div>
+    <div><dt>My role</dt><dd>Creator and product architect: vision, behavioural architecture, requirements and experience; directing AI-assisted development with Claude, Codex and ChatGPT; testing, reproducing defects, validating fixes and documenting decisions.</dd></div>
     <div><dt>Status</dt><dd>January 2025 to present. Working historical prototypes; development and governance recovery continue. Not a production deployment; the source is private.</dd></div>
   </dl>
   <div class="actions glance-actions">
-    <a class="btn solid" href="https://portfolio.maestrocollege.edu/cori-mattstedt" rel="noopener">Maestro College case study ↗</a>
-    <a class="btn" href="/contact/">Ask about Aevum</a>
+    <a class="btn solid" href="/contact/">Ask about Aevum</a>
   </div>
 
   <section class="chapter" aria-labelledby="c1">
@@ -138,9 +137,10 @@
       <div class="prose">
         <p>One of the most important decisions in the project was choosing human-governed AI over letting language models determine and enforce their own behavioural rules. Model output can be inconsistent, hard to trace and sometimes wrong.</p>
         <p>I designed the governance system, <strong>FIRST RETURN</strong>, around a separation of authority: AI can analyse information and propose rules, but only explicit human decisions can authorize them, supported by source verification, cryptographic signatures, audit trails and deterministic safeguards that stop unapproved changes from activating. It adds complexity and slows implementation. It buys trust, accountability and reproducibility.</p>
+        <p>The governance system remains under recovery, but its core review and authorization mechanisms have been implemented and exercised.</p>
       </div>
       <div class="lifecycle" aria-label="Separation of authority (conceptual)"><span>AI proposes</span><i>→</i><span>source verification</span><i>→</i><span>human decision, signed</span><i>→</i><span>auditable journal</span><i>→</i><span class="end">authorized rule</span></div>
-      <p class="muted" style="margin-top:calc(14px*var(--s));font:400 max(11px,calc(12.5px*var(--s))) var(--mono)">Conceptual summary of the public project description, not an implementation diagram.</p>
+      <p class="muted" style="margin-top:calc(14px*var(--s));font:400 max(11px,calc(12.5px*var(--s))) var(--mono)">Conceptual summary of the governance design, not an implementation diagram.</p>
     </div>
   </section>
 
@@ -149,12 +149,14 @@
     <div class="content prose">
       <p>During development of FIRST RETURN we found that identical AI processing tasks could produce inconsistent results, partly because of model prompt-caching behaviour. For a system that must tell verified rules from unreliable interpretations, that was serious.</p>
       <p>I led the investigation and directed AI-assisted debugging with Codex and Claude. We refined the extraction process, pinned model execution settings, strengthened evidence tracking and developed deterministic verification procedures. The resulting tests showed <strong>reproducible cold-start execution across 120 of 120 model calls</strong>, while added safeguards stop unresolved or conflicting decisions from silently entering active governance.</p>
+      <p>The larger recovery process is still ongoing, but this challenge taught me how to approach complex failures: investigate root causes, validate assumptions, develop measurable tests, and prioritize correctness over shortcuts.</p>
     </div>
   </section>
 
   <section class="chapter" aria-labelledby="c4">
     <div class="label"><span class="n">05</span><h2 class="d" id="c4">Milestones</h2></div>
     <div class="content">
+      <p class="lead" style="margin:0 0 calc(40px*var(--s));max-width:44ch">AevumOS progressed from an independent concept into a working local-first AI desktop prototype integrating conversational AI, persistent memory, document retrieval, voice interaction and interactive GPU-rendered environments.</p>
       <div class="ms5">
         <div><b>19</b><span>archived version milestones, evolving into a React, FastAPI and Electron desktop system</span></div>
         <div><b>104</b><span>source documents processed by the governance framework</span></div>
@@ -162,7 +164,8 @@
         <div><b>180</b><span>human governance decisions, cryptographically signed and journaled</span></div>
         <div><b>120/120</b><span>reproducible cold-start model calls in targeted testing</span></div>
       </div>
-      <p class="muted" style="margin-top:calc(28px*var(--s));font-size:calc(15.5px*var(--s))">An automated test suite covers AI behaviour, memory correctness, retrieval, security and governance safeguards. Final governance recovery and production activation remain incomplete.</p>
+      <div class="prose" style="margin-top:calc(36px*var(--s))"><p>The biggest result was demonstrating that complex AI capabilities could be integrated with accountable, human-controlled decision-making. The project has produced working software, tested technical safeguards and a substantial foundation for continued development.</p></div>
+      <p class="muted" style="margin-top:calc(20px*var(--s));font-size:calc(15.5px*var(--s))">An automated test suite covers AI behaviour, memory correctness, retrieval, security and governance safeguards. Final governance recovery and production activation remain incomplete.</p>
     </div>
   </section>
 
