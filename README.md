@@ -1,9 +1,17 @@
 # cori-mattstedt.github.io
 
-The professional website of Cori Mattstedt, published at **https://cori-mattstedt.github.io/**.
+[Monument](https://cori-mattstedt.github.io/) is Cori Mattstedt’s personal professional portfolio.
+It presents four independent projects, three narrated demonstrations and the evidence behind the work.
 
-This repository contains the built, static website only: HTML, CSS, a small script, fonts and
-images. There is no backend, database, analytics or tracking. It is published with GitHub Pages
+1. [Vaultrian](https://cori-mattstedt.github.io/projects/vaultrian/) is a completed proprietary Windows product for private document analysis. The [film](https://cori-mattstedt.github.io/projects/vaultrian/#demo) and independent acceptance results are public. The software and source remain private.
+2. [WorkflowPilot](https://cori-mattstedt.github.io/projects/workflowpilot/) demonstrates AI-assisted request intake with human approval.
+3. [LaunchPad](https://cori-mattstedt.github.io/projects/launchpad/) demonstrates integration testing and recovery over HTTP.
+4. [Aevum | AevumOS](https://cori-mattstedt.github.io/projects/aevum/) is my flagship AI architecture, still in development.
+
+[Verification](https://cori-mattstedt.github.io/work/#evidence) covers Vaultrian’s answer and citation checks separately from the application tests for WorkflowPilot and LaunchPad.
+
+This repository contains the built, static website only: HTML, CSS, a small script, fonts, images
+and Vaultrian’s demonstration media. There is no backend, database, analytics or tracking. It is published with GitHub Pages
 ("Deploy from a branch", `main`, `/ (root)`).
 
 The project showcases at `/01-WorkflowPilot/` and `/02-LaunchPad/` are separate repositories and
@@ -14,5 +22,5 @@ are not part of this one.
 - Text, images and design: © 2026 Cori Mattstedt. All rights reserved.
 - Fonts (Bodoni Moda, Newsreader, Geist, Geist Mono) are used under the SIL Open Font License 1.1.
   The licence texts are in `assets/fonts/licenses/`.
-- Demonstration videos and captions are loaded from the WorkflowPilot and LaunchPad project
-  showcases and remain part of those projects.
+- Vaultrian’s film, transcript and captions are © 2026 Cori Mattstedt. WorkflowPilot and LaunchPad
+  load their own videos and captions from their respective showcases.
