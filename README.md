@@ -1,12 +1,13 @@
 # cori-mattstedt.github.io
 
 [Monument](https://cori-mattstedt.github.io/) is Cori Mattstedt’s personal professional portfolio.
-It presents four independent projects, three narrated demonstrations and the evidence behind the work.
+It documents five independent projects. The homepage features four software projects and links to three narrated demonstrations. The fifth case study covers the portfolio itself.
 
 1. [Vaultrian](https://cori-mattstedt.github.io/projects/vaultrian/) is a completed proprietary Windows product for private document analysis. The [film](https://cori-mattstedt.github.io/projects/vaultrian/#demo) and independent acceptance results are public. The software and source remain private.
 2. [WorkflowPilot](https://cori-mattstedt.github.io/projects/workflowpilot/) demonstrates AI-assisted request intake with human approval.
 3. [LaunchPad](https://cori-mattstedt.github.io/projects/launchpad/) demonstrates integration testing and recovery over HTTP.
-4. [Aevum | AevumOS](https://cori-mattstedt.github.io/projects/aevum/) is my flagship AI architecture, still in development.
+4. [Aevum | AevumOS](https://cori-mattstedt.github.io/projects/aevum/) is Cori’s flagship AI architecture, still in development.
+5. [Monument](https://cori-mattstedt.github.io/projects/monument/) is the completed portfolio Cori designed, developed and maintains. Its case study covers responsive editorial design, an interactive WebGL sculpture, keyboard navigation and release verification.
 
 [Verification](https://cori-mattstedt.github.io/work/#evidence) covers Vaultrian’s answer and citation checks separately from the application tests for WorkflowPilot and LaunchPad.
 

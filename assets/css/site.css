@@ -128,7 +128,7 @@ nav.primary a[aria-current]::after{content:"";position:absolute;left:0;right:0;b
 @keyframes vt-out{to{opacity:0;filter:blur(calc(10px*var(--s)));transform:scale(.985)}}
 @keyframes vt-in{from{opacity:0;filter:blur(calc(10px*var(--s)));transform:scale(1.015)}}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
-.vt-vt{view-transition-name:t-vt}.vt-wp{view-transition-name:t-wp}.vt-lp{view-transition-name:t-lp}.vt-ae{view-transition-name:t-ae}
+.vt-vt{view-transition-name:t-vt}.vt-wp{view-transition-name:t-wp}.vt-lp{view-transition-name:t-lp}.vt-ae{view-transition-name:t-ae}.vt-mn{view-transition-name:t-mn}
 
 /* Rising blocks */
 .js .rise{opacity:0;transform:translateY(calc(36px*var(--s)));transition:opacity 1.4s var(--ease),transform 1.4s var(--ease)}
