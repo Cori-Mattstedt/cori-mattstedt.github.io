@@ -1,0 +1,38 @@
+Vaultrian 1.0
+Knowledge minus Complexity
+
+How much notice do we owe? Somewhere in the archives, there's a sentence that answers that question.
+
+Vaultrian brings that sentence into view. Private institutional intelligence.
+
+Meet Alder and Finch, a fictional archive preparing to change its scanning provider. The team needs to check the contract, and arrange the return of its original registers.
+
+They bring four documents into a private library. Vaultrian indexes the text on this computer, so the team can search across the collection.
+
+The first question is straightforward. What notice must either party give to terminate the preservation services agreement?
+
+Vaultrian retrieves relevant passages, then checks its reading against the evidence.
+
+Either party may terminate by giving the other party forty-five calendar days of written notice. Calendar days. In writing. Both details matter.
+
+Open the supporting evidence to see which document the answer came from.
+
+Select the numbered reference, and the original wording appears beside the answer. The team can check the interpretation without losing its place.
+
+For an organizational decision, a named reviewer can record the reason for adopting that reading.
+
+The record now distinguishes the human determination from the automatic interpretation.
+
+Next, the original registers need to travel back to the vault. How many numbered seals should the courier use?
+
+This time, two instructions cover the same shipment.
+
+Dispatch requires exactly two seals. Receiving requires exactly one. Neither instruction tells us which one takes priority.
+
+The reviewer leaves the question unresolved, so the team knows to check before shipping.
+
+The audit history keeps both decisions visible.
+
+Document processing and inference run locally. Once provisioned, Vaultrian can operate offline. Compatible local models can be changed as needs evolve. The team stays responsible for the files, backups, and exports.
+
+Vaultrian. Knowledge minus Complexity.
